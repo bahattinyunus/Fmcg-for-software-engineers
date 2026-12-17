@@ -14,7 +14,7 @@ Sadece teorik bilgi değil; **gerçekçi veri simülasyonları**, **Jupyter Note
 
 ---
 
-## � Vizyon
+## • Vizyon
 **"İş bitiren hedef o değil; gerçek FMCG problemlerinin teknik karşılığıdır."**
 
 FMCG hızlıdır, rekabetçidir ve hata affetmez. Burada yazılımın görevi sadece çalışmak değil, milyonlarca satırlık transactional veriyi saniyeler içinde **karar destek mekanizmasına** dönüştürmektir.
